@@ -11,6 +11,7 @@
 ### 🙋 About me
 
 - 🎯 I'm currently focused on **machine learning for financial data**: see [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor)
+- 🤖 I build **AI agents**: see [ai-finance-assistant](https://github.com/SaKsham266/ai-finance-assistant), a finance assistant built with Google ADK
 - 🌱 I'm learning **Generative AI** and working through [Generative AI for Beginners](https://github.com/SaKsham266/generative-ai-for-beginners)
 - 🤖 I like building hardware with **Arduino / C++**, such as an obstacle-detecting robot car
 - 💬 Ask me about **Python, Java, C++, or JavaScript**
@@ -29,6 +30,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| 💹 [ai-finance-assistant](https://github.com/SaKsham266/ai-finance-assistant) | AI agent that answers questions on real-time stock prices, company fundamentals and market news | Python, Google ADK, OpenRouter, Polygon API |
 | 📈 [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor) | Predicts stock price movements with machine learning | Python |
 | 🚗 [OBSTACLE-DETECTION-CAR](https://github.com/SaKsham266/OBSTACLE-DETECTION-CAR) | A robot car that senses obstacles and steers around them | C++ / Arduino |
 | 📚 [liibrary](https://github.com/SaKsham266/liibrary) | Library management system | Java |
