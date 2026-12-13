@@ -11,7 +11,7 @@
 ### 🙋 About me
 
 - 🎯 I'm currently focused on **machine learning for financial data**: see [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor)
-- 🤖 I build **AI agents**: see [ai-finance-assistant](https://github.com/SaKsham266/ai-finance-assistant), a finance assistant built with Google ADK
+- 🧠 I build **AI agents**: see [ai-finance-assistant](https://github.com/SaKsham266/ai-finance-assistant), a finance assistant built with Google ADK
 - 🌱 I'm learning **Generative AI** and working through [Generative AI for Beginners](https://github.com/SaKsham266/generative-ai-for-beginners)
 - 🤖 I like building hardware with **Arduino / C++**, such as an obstacle-detecting robot car
 - 💬 Ask me about **Python, Java, C++, or JavaScript**
