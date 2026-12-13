@@ -1,16 +1,52 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Saksham Sethi</h1>
+<h3 align="center">A developer who builds across ML, embedded systems, and the web</h3>
 
-<!--
-**SaKsham266/SaKsham266** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SaKsham266&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://github.com/SaKsham266?tab=followers"><img src="https://img.shields.io/github/followers/SaKsham266?label=Followers&style=flat" alt="followers" /></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🙋 About me
+
+- 🎯 I'm currently focused on **machine learning for financial data**: see [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor)
+- 🌱 I'm learning **Generative AI** and working through [Generative AI for Beginners](https://github.com/SaKsham266/generative-ai-for-beginners)
+- 🤖 I like building hardware with **Arduino / C++**, such as an obstacle-detecting robot car
+- 💬 Ask me about **Python, Java, C++, or JavaScript**
+
+---
+
+### 🛠️ Languages & tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,arduino,git,github,vscode&perline=10" alt="skills" />
+</p>
+
+---
+
+### 🚀 Featured projects
+
+| Project | Description | Tech |
+|---|---|---|
+| 📈 [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor) | Predicts stock price movements with machine learning | Python |
+| 🚗 [OBSTACLE-DETECTION-CAR](https://github.com/SaKsham266/OBSTACLE-DETECTION-CAR) | A robot car that senses obstacles and steers around them | C++ / Arduino |
+| 📚 [liibrary](https://github.com/SaKsham266/liibrary) | Library management system | Java |
+| ✅ [todo-list](https://github.com/SaKsham266/todo-list) | A to-do list web app | JavaScript |
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SaKsham266&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaKsham266&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=SaKsham266&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center"><i>⭐ Thanks for visiting! Feel free to explore my repos.</i></p>
