@@ -10,7 +10,7 @@
 
 ### 🙋 About me
 
-- 🎯 I'm currently focused on **machine learning for financial data**: see [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor)
+- 🎯 I'm currently focused on **machine learning for financial data**: see [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor), where an LSTM forecasts NIFTY 50 volatility better than GARCH
 - 🧠 I build **AI agents**: see [ai-finance-assistant](https://github.com/SaKsham266/ai-finance-assistant), a finance assistant built with Google ADK
 - 🌱 I'm learning **Generative AI** and working through [Generative AI for Beginners](https://github.com/SaKsham266/generative-ai-for-beginners)
 - 🤖 I like building hardware with **Arduino / C++**, such as an obstacle-detecting robot car
@@ -31,7 +31,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | 💹 [ai-finance-assistant](https://github.com/SaKsham266/ai-finance-assistant) | AI agent that answers questions on real-time stock prices, company fundamentals and market news | Python, Google ADK, OpenRouter, Polygon API |
-| 📈 [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor) | Predicts stock price movements with machine learning | Python |
+| 📈 [stock_market_predictor](https://github.com/SaKsham266/stock_market_predictor) | Forecasts NIFTY 50 volatility with an LSTM that beats GARCH(1,1) by 6.5%, served through FastAPI and Streamlit | Python, TensorFlow, FastAPI, Streamlit |
 | 🚗 [OBSTACLE-DETECTION-CAR](https://github.com/SaKsham266/OBSTACLE-DETECTION-CAR) | A robot car that senses obstacles and steers around them | C++ / Arduino |
 | 📚 [liibrary](https://github.com/SaKsham266/liibrary) | Library management system | Java |
 | ✅ [todo-list](https://github.com/SaKsham266/todo-list) | A to-do list web app | JavaScript |
